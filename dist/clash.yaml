@@ -130,38 +130,6 @@ proxies:
     alterId: 0
     network: "ws"
 
-  - name: "%E4%BC%8A%E6%9C%97+V2CROSS.COM"
-    type: "vless"
-    server: "217.60.57.76"
-    port: 8443
-    uuid: "d6f86ea2-e932-4ee8-aa54-e5203d42c173"
-    network: "tcp"
-    sni: "glyphs.larchstatic.com"
-    udp: true
-
-  - name: "%E4%BF%84%E7%BD%97%E6%96%AF+V2CROSS.COM"
-    type: "vless"
-    server: "82.202.139.118"
-    port: 443
-    uuid: "bbc8e4ce-0e3f-4ba7-b9b4-1d0ac34e83dc"
-    network: "tcp"
-    sni: "fi2.stich.my"
-    udp: true
-
-  - name: "%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM"
-    type: "ss"
-    server: "202.50.253.63"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM"
-    type: "ss"
-    server: "202.50.253.90"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
   - name: "%E4%BF%84%E7%BD%97%E6%96%AF+V2CROSS.COM"
     type: "vless"
     server: "178.248.236.229"
@@ -171,13 +139,20 @@ proxies:
     sni: "144.hexdey.com"
     udp: true
 
-  - name: "%E8%8B%B1%E5%9B%BD+V2CROSS.COM"
+  - name: "%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM"
+    type: "ss"
+    server: "202.50.253.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%E7%88%B1%E5%B0%94%E5%85%B0+V2CROSS.COM"
     type: "vless"
-    server: "167.172.35.223"
+    server: "83.141.73.90"
     port: 443
-    uuid: "40992c2a-513e-4837-9594-23411fd42afd"
+    uuid: "e894c08a-fecc-46f5-bf03-c95d0274c79d"
     network: "tcp"
-    sni: "167.172.35.223"
+    sni: "e293c7t.us6.h1clayd.click"
     udp: true
 
   - name: "%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM"
@@ -187,14 +162,44 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
 
-  - name: "美国 纽约州伊利县威廉斯维尔村ColoCrossing有限公司"
-    type: "vmess"
-    server: "172.245.106.236"
-    port: 23567
-    cipher: "auto"
-    uuid: "94b804fa-f7f0-4105-9544-ec667c876bee"
-    alterId: 0
+  - name: "%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM"
+    type: "ss"
+    server: "202.50.253.72"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%E4%BF%84%E7%BD%97%E6%96%AF+V2CROSS.COM"
+    type: "vless"
+    server: "185.134.203.106"
+    port: 443
+    uuid: "cfa7fab8-9aef-4291-b4a2-9b0fd464457a"
     network: "tcp"
+    sni: "1.3.3.7"
+    udp: true
+
+  - name: "%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM"
+    type: "ss"
+    server: "202.50.253.36"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%E4%BC%8A%E6%9C%97+V2CROSS.COM"
+    type: "vless"
+    server: "31.58.212.76"
+    port: 8443
+    uuid: "d6f86ea2-e932-4ee8-aa54-e5203d42c173"
+    network: "raw"
+    sni: "frames.larchstatic.com"
+    udp: true
+
+  - name: "%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM"
+    type: "ss"
+    server: "202.50.253.99"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
 
   - name: "%F0%9F%87%BA%F0%9F%87%B8US-156.146.38.169-0199"
     type: "ss"
@@ -1082,13 +1087,6 @@ proxies:
     cipher: "aes-256-gcm"
     password: "zDNVedRFPQexG9v"
 
-  - name: "%F0%9F%87%BA%F0%9F%87%B8US-15.204.247.244-0243"
-    type: "ss"
-    server: "15.204.247.244"
-    port: 443
-    cipher: "aes-256-gcm"
-    password: "pKEW8JPByTVTLtM"
-
 proxy-groups:
   - name: Proxy
     type: select
@@ -1109,21 +1107,21 @@ proxy-groups:
       - "github.com/freefq%20-%20%E5%B9%BF%E4%B8%9C%E7%9C%81%E6%B1%9F%E9%97%A8%E5%B8%82%E7%A7%BB%E5%8A%A8%2012"
       - "github.com/freefq - 美国Fastly全球Anycast节点 13"
       - "github.com/freefq - 美国CloudFlare节点 14"
+      - "%E4%BF%84%E7%BD%97%E6%96%AF+V2CROSS.COM"
+      - "%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM"
+      - "%E7%88%B1%E5%B0%94%E5%85%B0+V2CROSS.COM"
+      - "%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM"
+      - "%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM"
+      - "%E4%BF%84%E7%BD%97%E6%96%AF+V2CROSS.COM"
+      - "%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM"
       - "%E4%BC%8A%E6%9C%97+V2CROSS.COM"
-      - "%E4%BF%84%E7%BD%97%E6%96%AF+V2CROSS.COM"
       - "%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM"
-      - "%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM"
-      - "%E4%BF%84%E7%BD%97%E6%96%AF+V2CROSS.COM"
-      - "%E8%8B%B1%E5%9B%BD+V2CROSS.COM"
-      - "%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM"
-      - "美国 纽约州伊利县威廉斯维尔村ColoCrossing有限公司"
       - "%F0%9F%87%BA%F0%9F%87%B8US-156.146.38.169-0199"
       - "%F0%9F%87%BA%F0%9F%87%B8US-193.151.160.9-0110"
       - "%F0%9F%87%BA%F0%9F%87%B8US-156.146.38.168-0142"
       - "%F0%9F%87%BA%F0%9F%87%B8US-156.146.38.170-0155"
       - "%F0%9F%87%BA%F0%9F%87%B8US-37.19.198.243-0121"
       - "%F0%9F%87%AC%F0%9F%87%A7GB-185.176.206.9-0117"
-      - "%F0%9F%87%A6%F0%9F%87%AAAE-151.241.19.29-0116"
   - name: Auto
     type: url-test
     proxies:
@@ -1142,21 +1140,21 @@ proxy-groups:
       - "github.com/freefq%20-%20%E5%B9%BF%E4%B8%9C%E7%9C%81%E6%B1%9F%E9%97%A8%E5%B8%82%E7%A7%BB%E5%8A%A8%2012"
       - "github.com/freefq - 美国Fastly全球Anycast节点 13"
       - "github.com/freefq - 美国CloudFlare节点 14"
+      - "%E4%BF%84%E7%BD%97%E6%96%AF+V2CROSS.COM"
+      - "%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM"
+      - "%E7%88%B1%E5%B0%94%E5%85%B0+V2CROSS.COM"
+      - "%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM"
+      - "%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM"
+      - "%E4%BF%84%E7%BD%97%E6%96%AF+V2CROSS.COM"
+      - "%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM"
       - "%E4%BC%8A%E6%9C%97+V2CROSS.COM"
-      - "%E4%BF%84%E7%BD%97%E6%96%AF+V2CROSS.COM"
       - "%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM"
-      - "%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM"
-      - "%E4%BF%84%E7%BD%97%E6%96%AF+V2CROSS.COM"
-      - "%E8%8B%B1%E5%9B%BD+V2CROSS.COM"
-      - "%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM"
-      - "美国 纽约州伊利县威廉斯维尔村ColoCrossing有限公司"
       - "%F0%9F%87%BA%F0%9F%87%B8US-156.146.38.169-0199"
       - "%F0%9F%87%BA%F0%9F%87%B8US-193.151.160.9-0110"
       - "%F0%9F%87%BA%F0%9F%87%B8US-156.146.38.168-0142"
       - "%F0%9F%87%BA%F0%9F%87%B8US-156.146.38.170-0155"
       - "%F0%9F%87%BA%F0%9F%87%B8US-37.19.198.243-0121"
       - "%F0%9F%87%AC%F0%9F%87%A7GB-185.176.206.9-0117"
-      - "%F0%9F%87%A6%F0%9F%87%AAAE-151.241.19.29-0116"
     url: http://www.gstatic.com/generate_204
     interval: 300
 
