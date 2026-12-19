@@ -131,88 +131,13 @@ proxies:
     network: "ws"
 
   - name: "%E7%BE%8E%E5%9B%BD+%E5%8A%A0%E5%B7%9E"
-    type: "vless"
-    server: "64.204.147.241"
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    network: "tcp"
-    sni: "cloudflare.com"
-    udp: true
-
-  - name: "%E7%BE%8E%E5%9B%BD+%E5%8A%A0%E5%B7%9E"
     type: "ss"
-    server: "64.204.147.117"
+    server: "64.204.147.99"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
 
-  - name: "%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM"
-    type: "ss"
-    server: "202.50.253.90"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%E8%A5%BF%E7%8F%AD%E7%89%99+V2CROSS.COM"
-    type: "ss"
-    server: "93.177.115.18"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "丹麦 V2CROSS.COM"
-    type: "vmess"
-    server: "158.173.142.208"
-    port: 1270
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    network: "tcp"
-
-  - name: "%E4%B8%B9%E9%BA%A6+V2CROSS.COM"
-    type: "ss"
-    server: "158.173.142.9"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%E4%BC%8A%E6%9C%97+V2CROSS.COM"
-    type: "vless"
-    server: "151.242.31.151"
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    network: "tcp"
-    sni: "cloudflare.com"
-    udp: true
-
-  - name: "乌克兰 V2CROSS.COM"
-    type: "vmess"
-    server: "178.93.212.231"
-    port: 11371
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    network: "tcp"
-
-  - name: "伊朗 V2CROSS.COM"
-    type: "vmess"
-    server: "151.247.78.15"
-    port: 11371
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    network: "tcp"
-
-  - name: "新西兰 V2CROSS.COM"
-    type: "vmess"
-    server: "202.50.253.33"
-    port: 11371
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    network: "tcp"
-
-  - name: "%E6%97%A5%E6%9C%AC%E4%B8%9C%E4%BA%AC+Amazon%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83"
+  - name: "%E6%97%A5%E6%9C%AC+%E4%B8%9C%E4%BA%AC%E9%83%BDAmazon%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83"
     type: "trojan"
     server: "sclass-c2.catcat321.com"
     port: 20003
@@ -220,78 +145,149 @@ proxies:
     sni: "hk.catxstar.com"
     udp: true
 
-  - name: "%E4%BC%8A%E6%9C%97+V2CROSS.COM"
-    type: "ss"
-    server: "151.242.31.171"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "乌克兰 V2CROSS.COM"
+  - name: "丹麦 V2CROSS.COM"
     type: "vmess"
-    server: "178.93.212.80"
+    server: "158.173.140.8"
     port: 1270
     cipher: "auto"
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     network: "tcp"
 
-  - name: "乌克兰 V2CROSS.COM"
-    type: "vmess"
-    server: "178.93.212.152"
-    port: 1270
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    network: "tcp"
-
-  - name: "希腊 V2CROSS.COM"
-    type: "vmess"
-    server: "185.155.103.6"
-    port: 11371
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    network: "tcp"
-
-  - name: "%E7%BE%8E%E5%9B%BD+%E8%81%94%E5%90%88%E8%88%AA%E7%A9%BA%E9%80%9A%E4%BF%A1%E7%BD%91%E7%BB%9C%28%E5%8C%97%E9%83%A8%E9%80%9A%E7%94%A8%29"
+  - name: "%E4%B9%8C%E5%85%8B%E5%85%B0+V2CROSS.COM"
     type: "ss"
-    server: "76.9.109.63"
+    server: "178.93.212.171"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
 
-  - name: "美国 V2CROSS.COM"
+  - name: "%E4%B8%B9%E9%BA%A6+V2CROSS.COM"
+    type: "ss"
+    server: "158.173.6.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "乌克兰 V2CROSS.COM"
     type: "vmess"
-    server: "173.232.182.33"
+    server: "178.93.212.6"
     port: 11371
     cipher: "auto"
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     network: "tcp"
 
-  - name: "乌克兰 V2CROSS.COM"
-    type: "vmess"
-    server: "178.93.212.24"
-    port: 11371
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    network: "tcp"
+  - name: "%E7%BE%8E%E5%9B%BD+CloudFlare%E8%8A%82%E7%82%B9"
+    type: "vless"
+    server: "104.18.39.50"
+    port: 2096
+    uuid: "13a35482-25e7-4939-831f-4fb3b70c493a"
+    network: "ws"
+    sni: "hhh-73a.pages.dev"
+    udp: true
+
+  - name: "%E4%B9%8C%E5%85%8B%E5%85%B0+V2CROSS.COM"
+    type: "ss"
+    server: "178.93.212.144"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%E7%BE%8E%E5%9B%BD+"
+    type: "ss"
+    server: "40.27.216.54"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
 
   - name: "%E8%8B%B1%E5%9B%BD+V2CROSS.COM"
+    type: "ss"
+    server: "82.153.62.136"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "英国 V2CROSS.COM"
+    type: "vmess"
+    server: "82.153.62.33"
+    port: 11371
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    network: "tcp"
+
+  - name: "%E7%BE%8E%E5%9B%BD+"
+    type: "ss"
+    server: "40.27.216.63"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "乌克兰 V2CROSS.COM"
+    type: "vmess"
+    server: "178.93.212.98"
+    port: 1270
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    network: "raw"
+
+  - name: "%E7%BE%8E%E5%9B%BD+V2CROSS.COM"
     type: "vless"
-    server: "82.153.233.70"
+    server: "173.232.182.178"
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     network: "tcp"
     sni: "cloudflare.com"
     udp: true
 
+  - name: "%E7%BE%8E%E5%9B%BD+Xerox"
+    type: "vless"
+    server: "13.141.51.162"
+    port: 443
+    uuid: "1921f41b-3860-4a73-93c1-2d89e7b44b0b"
+    network: "tcp"
+    sni: "55661dt.nl9.hopnode.icu"
+    udp: true
+
   - name: "乌克兰 V2CROSS.COM"
     type: "vmess"
-    server: "178.93.212.107"
-    port: 1270
+    server: "178.93.212.159"
+    port: 11371
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    network: "raw"
+
+  - name: "乌克兰 V2CROSS.COM"
+    type: "vmess"
+    server: "178.93.212.51"
+    port: 11371
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    network: "raw"
+
+  - name: "%E7%BE%8E%E5%9B%BD+"
+    type: "ss"
+    server: "40.27.216.45"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "乌克兰 V2CROSS.COM"
+    type: "vmess"
+    server: "178.93.212.114"
+    port: 11371
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    network: "tcp"
+
+  - name: "乌克兰 V2CROSS.COM"
+    type: "vmess"
+    server: "178.93.212.105"
+    port: 11371
     cipher: "auto"
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -1123,20 +1119,20 @@ proxy-groups:
       - "github.com/freefq - 美国Fastly全球Anycast节点 13"
       - "github.com/freefq - 美国CloudFlare节点 14"
       - "%E7%BE%8E%E5%9B%BD+%E5%8A%A0%E5%B7%9E"
-      - "%E7%BE%8E%E5%9B%BD+%E5%8A%A0%E5%B7%9E"
-      - "%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM"
-      - "%E8%A5%BF%E7%8F%AD%E7%89%99+V2CROSS.COM"
+      - "%E6%97%A5%E6%9C%AC+%E4%B8%9C%E4%BA%AC%E9%83%BDAmazon%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83"
       - "丹麦 V2CROSS.COM"
+      - "%E4%B9%8C%E5%85%8B%E5%85%B0+V2CROSS.COM"
       - "%E4%B8%B9%E9%BA%A6+V2CROSS.COM"
-      - "%E4%BC%8A%E6%9C%97+V2CROSS.COM"
       - "乌克兰 V2CROSS.COM"
-      - "伊朗 V2CROSS.COM"
-      - "新西兰 V2CROSS.COM"
-      - "%E6%97%A5%E6%9C%AC%E4%B8%9C%E4%BA%AC+Amazon%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83"
-      - "%E4%BC%8A%E6%9C%97+V2CROSS.COM"
+      - "%E7%BE%8E%E5%9B%BD+CloudFlare%E8%8A%82%E7%82%B9"
+      - "%E4%B9%8C%E5%85%8B%E5%85%B0+V2CROSS.COM"
+      - "%E7%BE%8E%E5%9B%BD+"
+      - "%E8%8B%B1%E5%9B%BD+V2CROSS.COM"
+      - "英国 V2CROSS.COM"
+      - "%E7%BE%8E%E5%9B%BD+"
       - "乌克兰 V2CROSS.COM"
-      - "乌克兰 V2CROSS.COM"
-      - "希腊 V2CROSS.COM"
+      - "%E7%BE%8E%E5%9B%BD+V2CROSS.COM"
+      - "%E7%BE%8E%E5%9B%BD+Xerox"
   - name: Auto
     type: url-test
     proxies:
@@ -1156,20 +1152,20 @@ proxy-groups:
       - "github.com/freefq - 美国Fastly全球Anycast节点 13"
       - "github.com/freefq - 美国CloudFlare节点 14"
       - "%E7%BE%8E%E5%9B%BD+%E5%8A%A0%E5%B7%9E"
-      - "%E7%BE%8E%E5%9B%BD+%E5%8A%A0%E5%B7%9E"
-      - "%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM"
-      - "%E8%A5%BF%E7%8F%AD%E7%89%99+V2CROSS.COM"
+      - "%E6%97%A5%E6%9C%AC+%E4%B8%9C%E4%BA%AC%E9%83%BDAmazon%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83"
       - "丹麦 V2CROSS.COM"
+      - "%E4%B9%8C%E5%85%8B%E5%85%B0+V2CROSS.COM"
       - "%E4%B8%B9%E9%BA%A6+V2CROSS.COM"
-      - "%E4%BC%8A%E6%9C%97+V2CROSS.COM"
       - "乌克兰 V2CROSS.COM"
-      - "伊朗 V2CROSS.COM"
-      - "新西兰 V2CROSS.COM"
-      - "%E6%97%A5%E6%9C%AC%E4%B8%9C%E4%BA%AC+Amazon%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83"
-      - "%E4%BC%8A%E6%9C%97+V2CROSS.COM"
+      - "%E7%BE%8E%E5%9B%BD+CloudFlare%E8%8A%82%E7%82%B9"
+      - "%E4%B9%8C%E5%85%8B%E5%85%B0+V2CROSS.COM"
+      - "%E7%BE%8E%E5%9B%BD+"
+      - "%E8%8B%B1%E5%9B%BD+V2CROSS.COM"
+      - "英国 V2CROSS.COM"
+      - "%E7%BE%8E%E5%9B%BD+"
       - "乌克兰 V2CROSS.COM"
-      - "乌克兰 V2CROSS.COM"
-      - "希腊 V2CROSS.COM"
+      - "%E7%BE%8E%E5%9B%BD+V2CROSS.COM"
+      - "%E7%BE%8E%E5%9B%BD+Xerox"
     url: http://www.gstatic.com/generate_204
     interval: 300
 
