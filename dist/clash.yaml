@@ -130,14 +130,57 @@ proxies:
     alterId: 0
     network: "ws"
 
-  - name: "%E7%BE%8E%E5%9B%BD+V2CROSS.COM"
+  - name: "%E4%BC%8A%E6%9C%97+V2CROSS.COM"
     type: "vless"
-    server: "140.248.145.242"
+    server: "176.12.79.55"
+    port: 443
+    uuid: "991a2857-4944-42d7-b5da-cd62e102efee"
+    network: "tcp"
+    sni: "kz2.s812331.shop"
+    udp: true
+
+  - name: "%E5%8D%97%E9%9D%9E+V2CROSS.COM"
+    type: "vless"
+    server: "45.194.66.117"
+    port: 9443
+    uuid: "16390237-db45-4698-989e-51c12d9327ad"
+    network: "tcp"
+    sni: "sirnichki.online"
+    udp: true
+
+  - name: "%E7%BE%8E%E5%9B%BD+CloudFlare%E8%8A%82%E7%82%B9"
+    type: "vless"
+    server: "relieved-alexia-voice-google-7eb68f94.koyeb.app"
+    port: 443
+    uuid: "640943ce-18c9-4136-bc26-edd525292e1a"
+    network: "ws"
+    sni: "relieved-alexia-voice-google-7eb68f94.koyeb.app"
+    udp: true
+
+  - name: "%E7%91%9E%E5%85%B8+V2CROSS.COM"
+    type: "vless"
+    server: "guessable-turnpikes.cdn-content.com"
     port: 443
     uuid: "d2285863-72f2-4ba5-8046-21f5066877ab"
     network: "ws"
-    sni: "piracy-android.video-streams.org"
+    sni: "guessable-turnpikes.cdn-content.com"
     udp: true
+
+  - name: "美国 加州"
+    type: "vmess"
+    server: "64.204.147.98"
+    port: 1270
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    network: "tcp"
+
+  - name: "%E7%BE%8E%E5%9B%BD+%E5%8D%8E%E7%9B%9B%E9%A1%BFCogent%E9%80%9A%E4%BF%A1%E5%85%AC%E5%8F%B8"
+    type: "ss"
+    server: "38.109.228.149"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
 
   - name: "美国 加州"
     type: "vmess"
@@ -148,939 +191,904 @@ proxies:
     alterId: 0
     network: "tcp"
 
-  - name: "%E5%8D%97%E9%9D%9E+V2CROSS.COM"
-    type: "vless"
-    server: "45.194.66.124"
-    port: 9443
-    uuid: "a5073f2f-980e-4692-9228-2a9b9612641a"
+  - name: "伊朗 V2CROSS.COM"
+    type: "vmess"
+    server: "151.242.31.177"
+    port: 11371
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
     network: "tcp"
-    sni: "sirnichki.online"
-    udp: true
 
-  - name: "%E4%BF%84%E7%BD%97%E6%96%AF+V2CROSS.COM"
+  - name: "%E7%91%9E%E5%85%B8+V2CROSS.COM"
     type: "vless"
-    server: "sowt-analitics.me"
+    server: "imaginary-warren.video-streams.org"
     port: 443
-    uuid: "3825dcb0-bc7e-4c8a-832e-b6d74c98e219"
+    uuid: "d2285863-72f2-4ba5-8046-21f5066877ab"
     network: "ws"
-    sni: "sowt-analitics.me"
+    sni: "imaginary-warren.video-streams.org"
     udp: true
 
-  - name: "%E7%88%B1%E6%B2%99%E5%B0%BC%E4%BA%9A+V2CROSS.COM"
+  - name: "%E7%91%9E%E5%85%B8+V2CROSS.COM"
     type: "vless"
-    server: "196.196.148.227"
+    server: "anecdotal-part.video-streams.org"
     port: 443
-    uuid: "2d0e52a0-2600-46a2-9b98-14ac868ce341"
-    network: "tcp"
-    sni: "6d0d3ct.se5.h1clayd.shop"
+    uuid: "d2285863-72f2-4ba5-8046-21f5066877ab"
+    network: "ws"
+    sni: "anecdotal-part.video-streams.org"
     udp: true
 
-  - name: "%F0%9F%87%BA%F0%9F%87%B8US-62.169.132.9-3154"
-    type: "ss"
-    server: "62.169.132.9"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%BA%F0%9F%87%B8US-40.27.216.18-3275"
-    type: "ss"
-    server: "40.27.216.18"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.117-0887"
-    type: "ss"
-    server: "178.93.212.117"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%BA%F0%9F%87%B8US-23.108.41.72-0995"
-    type: "ss"
-    server: "23.108.41.72"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.108-3252"
-    type: "ss"
-    server: "178.93.212.108"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%BA%F0%9F%87%B8US-152.233.5.163-1021"
-    type: "ss"
-    server: "152.233.5.163"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%BA%F0%9F%87%B8US-176.116.32.9-0998"
-    type: "ss"
-    server: "176.116.32.9"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%BA%F0%9F%87%B8US-40.27.216.54-3280"
-    type: "ss"
-    server: "40.27.216.54"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.135-3253"
-    type: "ss"
-    server: "178.93.212.135"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.189-3248"
-    type: "ss"
-    server: "178.93.212.189"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.144-3263"
-    type: "ss"
-    server: "178.93.212.144"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%BA%F0%9F%87%B8US-40.27.216.45-3309"
-    type: "ss"
-    server: "40.27.216.45"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%BA%F0%9F%87%B8US-40.27.216.63-3278"
-    type: "ss"
-    server: "40.27.216.63"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.234-3260"
-    type: "ss"
-    server: "178.93.212.234"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%BA%F0%9F%87%B8US-40.27.216.72-3277"
-    type: "ss"
-    server: "40.27.216.72"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.99-3247"
-    type: "ss"
-    server: "178.93.212.99"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%BA%F0%9F%87%B8US-40.27.216.81-3281"
-    type: "ss"
-    server: "40.27.216.81"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.216-3249"
-    type: "ss"
-    server: "178.93.212.216"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%BA%F0%9F%87%B8US-76.9.109.54-3282"
-    type: "ss"
-    server: "76.9.109.54"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%BA%F0%9F%87%B8US-76.9.109.18-3285"
-    type: "ss"
-    server: "76.9.109.18"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.36-0884"
-    type: "ss"
-    server: "178.93.212.36"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%BA%F0%9F%87%B8US-76.9.109.9-3287"
-    type: "ss"
-    server: "76.9.109.9"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.153-0888"
-    type: "ss"
-    server: "178.93.212.153"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.225-3268"
-    type: "ss"
-    server: "178.93.212.225"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%BA%F0%9F%87%B8US-76.9.109.27-3291"
-    type: "ss"
-    server: "76.9.109.27"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%BA%F0%9F%87%B8US-216.122.186.45-0999"
-    type: "ss"
-    server: "216.122.186.45"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%BA%F0%9F%87%B8US-76.9.109.81-3284"
+  - name: "%F0%9F%87%BA%F0%9F%87%B8US-76.9.109.81-0167"
     type: "ss"
     server: "76.9.109.81"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
 
-  - name: "%F0%9F%87%BA%F0%9F%87%B8US-158.173.6.9-3070"
+  - name: "%F0%9F%87%BA%F0%9F%87%B8US-76.9.109.72-0170"
     type: "ss"
-    server: "158.173.6.9"
+    server: "76.9.109.72"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
 
-  - name: "%F0%9F%87%BA%F0%9F%87%B8US-76.9.109.45-3276"
+  - name: "%F0%9F%87%BA%F0%9F%87%B8US-76.9.109.9-0171"
+    type: "ss"
+    server: "76.9.109.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%BA%F0%9F%87%B8US-76.9.109.18-0164"
+    type: "ss"
+    server: "76.9.109.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%BA%F0%9F%87%B8US-76.9.109.63-0168"
+    type: "ss"
+    server: "76.9.109.63"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%BA%F0%9F%87%B8US-216.122.186.45-0165"
+    type: "ss"
+    server: "216.122.186.45"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.117-0187"
+    type: "ss"
+    server: "178.93.212.117"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%BA%F0%9F%87%B8US-76.9.109.45-0161"
     type: "ss"
     server: "76.9.109.45"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
 
-  - name: "%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.126-3267"
+  - name: "%F0%9F%87%BA%F0%9F%87%B8US-157.254.25.9-0188"
     type: "ss"
-    server: "178.93.212.126"
+    server: "157.254.25.9"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
 
-  - name: "%F0%9F%87%BA%F0%9F%87%A6UA-178.93.231.18-3244"
+  - name: "%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.234-5148"
     type: "ss"
-    server: "178.93.231.18"
+    server: "178.93.212.234"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
 
-  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-185.176.206.9-0949"
+  - name: "%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.144-5139"
     type: "ss"
-    server: "185.176.206.9"
+    server: "178.93.212.144"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
 
-  - name: "%F0%9F%87%A8%F0%9F%87%A6CA-158.173.16.9-3067"
+  - name: "%F0%9F%87%BA%F0%9F%87%B8US-62.169.132.9-5008"
     type: "ss"
-    server: "158.173.16.9"
+    server: "62.169.132.9"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
 
-  - name: "%F0%9F%87%B2%F0%9F%87%BDMX-151.242.20.18-3195"
+  - name: "%F0%9F%87%BA%F0%9F%87%B8US-40.27.216.63-0177"
     type: "ss"
-    server: "151.242.20.18"
+    server: "40.27.216.63"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
 
-  - name: "%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.162-3257"
+  - name: "%F0%9F%87%BA%F0%9F%87%B8US-40.27.216.9-0182"
     type: "ss"
-    server: "178.93.212.162"
+    server: "40.27.216.9"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
 
-  - name: "%F0%9F%87%B2%F0%9F%87%BDMX-151.242.20.36-3165"
+  - name: "%F0%9F%87%BA%F0%9F%87%B8US-176.116.32.9-0189"
     type: "ss"
-    server: "151.242.20.36"
+    server: "176.116.32.9"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
 
-  - name: "%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.45-3256"
+  - name: "%F0%9F%87%BA%F0%9F%87%B8US-76.9.109.27-0172"
     type: "ss"
-    server: "178.93.212.45"
+    server: "76.9.109.27"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
 
-  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-158.173.134.9-0937"
-    type: "ss"
-    server: "158.173.134.9"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.18-0882"
-    type: "ss"
-    server: "178.93.212.18"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%BA%F0%9F%87%B8US-40.27.216.27-3279"
-    type: "ss"
-    server: "40.27.216.27"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%AB%F0%9F%87%B7FR-178.92.58.36-0927"
-    type: "ss"
-    server: "178.92.58.36"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%A9%F0%9F%87%AADE-64.204.147.243-3307"
-    type: "ss"
-    server: "64.204.147.243"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%B3%F0%9F%87%B1NL-217.217.212.36-0972"
-    type: "ss"
-    server: "217.217.212.36"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%B3%F0%9F%87%B1NL-108.181.124.226-3060"
-    type: "ss"
-    server: "108.181.124.226"
-    port: 443
-    cipher: "chacha20-ietf-poly1305"
-    password: "6daLqV3AjUb3"
-
-  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-82.153.62.99-0910"
-    type: "ss"
-    server: "82.153.62.99"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%A9%F0%9F%87%AADE-151.242.31.162-3178"
-    type: "ss"
-    server: "151.242.31.162"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.207-3262"
-    type: "ss"
-    server: "178.93.212.207"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-82.153.62.163-3096"
-    type: "ss"
-    server: "82.153.62.163"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-82.153.62.54-0906"
-    type: "ss"
-    server: "82.153.62.54"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-82.153.62.136-3122"
-    type: "ss"
-    server: "82.153.62.136"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%A9%F0%9F%87%AADE-95.177.109.35-0905"
-    type: "ss"
-    server: "95.177.109.35"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-82.153.62.154-3121"
-    type: "ss"
-    server: "82.153.62.154"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%BA%F0%9F%87%B8US-185.155.103.209-3159"
-    type: "ss"
-    server: "185.155.103.209"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-82.153.62.27-3155"
-    type: "ss"
-    server: "82.153.62.27"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%A9%F0%9F%87%AADE-64.204.147.225-3295"
-    type: "ss"
-    server: "64.204.147.225"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%A9%F0%9F%87%AADE-151.242.31.18-3171"
-    type: "ss"
-    server: "151.242.31.18"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-82.153.62.90-3152"
-    type: "ss"
-    server: "82.153.62.90"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%B2%F0%9F%87%A9MD-158.173.196.82-0968"
-    type: "ss"
-    server: "158.173.196.82"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%A9%F0%9F%87%AADE-151.242.31.90-3175"
-    type: "ss"
-    server: "151.242.31.90"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%B3%F0%9F%87%B1NL-193.29.139.223-3210"
-    type: "ss"
-    server: "193.29.139.223"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-
-  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-82.153.62.181-1016"
-    type: "ss"
-    server: "82.153.62.181"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-82.153.62.18-0911"
-    type: "ss"
-    server: "82.153.62.18"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%B3%F0%9F%87%B1NL-193.29.139.147-3208"
-    type: "ss"
-    server: "193.29.139.147"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-
-  - name: "%F0%9F%87%A9%F0%9F%87%AADE-151.242.31.153-3188"
-    type: "ss"
-    server: "151.242.31.153"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%BA%F0%9F%87%A6UA-188.191.111.49-3251"
-    type: "ss"
-    server: "188.191.111.49"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-82.38.31.210-3133"
-    type: "ss"
-    server: "82.38.31.210"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-
-  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-82.153.62.145-0913"
-    type: "ss"
-    server: "82.153.62.145"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.27-0885"
-    type: "ss"
-    server: "178.93.212.27"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-82.153.62.190-3135"
-    type: "ss"
-    server: "82.153.62.190"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%B2%F0%9F%87%A9MD-158.173.196.73-0969"
-    type: "ss"
-    server: "158.173.196.73"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-82.38.31.214-3149"
-    type: "ss"
-    server: "82.38.31.214"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-
-  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-82.153.62.72-3153"
-    type: "ss"
-    server: "82.153.62.72"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%A9%F0%9F%87%AADE-64.204.147.162-3310"
-    type: "ss"
-    server: "64.204.147.162"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-82.153.62.81-3137"
-    type: "ss"
-    server: "82.153.62.81"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-82.153.62.36-3156"
-    type: "ss"
-    server: "82.153.62.36"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%BA%F0%9F%87%B8US-158.173.6.209-3065"
-    type: "ss"
-    server: "158.173.6.209"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-82.153.233.27-3128"
-    type: "ss"
-    server: "82.153.233.27"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-82.38.31.205-3129"
-    type: "ss"
-    server: "82.38.31.205"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-
-  - name: "%F0%9F%87%A9%F0%9F%87%AADE-151.242.31.108-3170"
-    type: "ss"
-    server: "151.242.31.108"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-82.153.62.63-3145"
-    type: "ss"
-    server: "82.153.62.63"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.180-3241"
-    type: "ss"
-    server: "178.93.212.180"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%A9%F0%9F%87%AADE-64.204.147.207-3289"
-    type: "ss"
-    server: "64.204.147.207"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-82.153.62.108-3136"
-    type: "ss"
-    server: "82.153.62.108"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-82.38.31.193-3102"
-    type: "ss"
-    server: "82.38.31.193"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-
-  - name: "%F0%9F%87%A9%F0%9F%87%AADE-151.242.31.45-3166"
-    type: "ss"
-    server: "151.242.31.45"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%B2%F0%9F%87%BDMX-151.242.20.27-3176"
-    type: "ss"
-    server: "151.242.20.27"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-82.38.31.206-3110"
-    type: "ss"
-    server: "82.38.31.206"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-
-  - name: "%F0%9F%87%A9%F0%9F%87%AADE-151.242.31.81-3177"
-    type: "ss"
-    server: "151.242.31.81"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%A9%F0%9F%87%AADE-151.242.31.189-3183"
-    type: "ss"
-    server: "151.242.31.189"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-82.38.31.202-3130"
-    type: "ss"
-    server: "82.38.31.202"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-
-  - name: "%F0%9F%87%A8%F0%9F%87%ADCH-178.94.213.18-0895"
-    type: "ss"
-    server: "178.94.213.18"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-82.153.233.54-3131"
-    type: "ss"
-    server: "82.153.233.54"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%A9%F0%9F%87%AADE-64.204.147.252-3274"
-    type: "ss"
-    server: "64.204.147.252"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-82.38.31.217-3138"
-    type: "ss"
-    server: "82.38.31.217"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-
-  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-82.38.31.203-0980"
-    type: "ss"
-    server: "82.38.31.203"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-
-  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-82.153.233.9-0892"
-    type: "ss"
-    server: "82.153.233.9"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-82.38.31.190-3103"
-    type: "ss"
-    server: "82.38.31.190"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-
-  - name: "%F0%9F%87%A9%F0%9F%87%AADE-64.204.147.180-0908"
-    type: "ss"
-    server: "64.204.147.180"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%AE%F0%9F%87%B8IS-158.173.199.9-0957"
-    type: "ss"
-    server: "158.173.199.9"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-82.38.31.216-0978"
-    type: "ss"
-    server: "82.38.31.216"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-
-  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-82.38.31.191-3114"
-    type: "ss"
-    server: "82.38.31.191"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-
-  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-82.38.31.189-3099"
-    type: "ss"
-    server: "82.38.31.189"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-
-  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-82.38.31.192-3113"
-    type: "ss"
-    server: "82.38.31.192"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-
-  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-82.153.233.36-3107"
-    type: "ss"
-    server: "82.153.233.36"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-82.38.31.187-3115"
-    type: "ss"
-    server: "82.38.31.187"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-
-  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-82.153.62.9-3144"
-    type: "ss"
-    server: "82.153.62.9"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%A9%F0%9F%87%AADE-151.242.31.135-3180"
-    type: "ss"
-    server: "151.242.31.135"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%A9%F0%9F%87%AADE-151.242.31.117-0914"
-    type: "ss"
-    server: "151.242.31.117"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%AE%F0%9F%87%B9IT-202.50.253.18-3214"
-    type: "ss"
-    server: "202.50.253.18"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%AA%F0%9F%87%AAEE-158.173.197.18-0915"
-    type: "ss"
-    server: "158.173.197.18"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-82.153.62.172-3134"
-    type: "ss"
-    server: "82.153.62.172"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%BA%F0%9F%87%B8US-188.208.49.18-1013"
+  - name: "%F0%9F%87%BA%F0%9F%87%B8US-188.208.49.18-0175"
     type: "ss"
     server: "188.208.49.18"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
 
-  - name: "%F0%9F%87%B3%F0%9F%87%B1NL-193.29.139.168-3209"
+  - name: "%F0%9F%87%BA%F0%9F%87%B8US-40.27.216.54-0190"
     type: "ss"
-    server: "193.29.139.168"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "QCXDxuDlTTMD7jtgHUjIoj"
-
-  - name: "%F0%9F%87%AE%F0%9F%87%B9IT-202.50.253.18-3212"
-    type: "ss"
-    server: "202.50.253.18"
-    port: 2999
+    server: "40.27.216.54"
+    port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
 
-  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-82.38.31.180-3106"
+  - name: "%F0%9F%87%BA%F0%9F%87%B8US-40.27.216.18-0176"
     type: "ss"
-    server: "82.38.31.180"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
+    server: "40.27.216.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
 
-  - name: "%F0%9F%87%BA%F0%9F%87%B8US-158.173.4.9-1002"
+  - name: "%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.153-0185"
+    type: "ss"
+    server: "178.93.212.153"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%B2%F0%9F%87%BDMX-151.242.20.27-5089"
+    type: "ss"
+    server: "151.242.20.27"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%B2%F0%9F%87%BDMX-151.242.20.9-5083"
+    type: "ss"
+    server: "151.242.20.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%B2%F0%9F%87%BDMX-151.242.20.36-5073"
+    type: "ss"
+    server: "151.242.20.36"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%B2%F0%9F%87%BDMX-151.242.20.18-5079"
+    type: "ss"
+    server: "151.242.20.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%BA%F0%9F%87%B8US-40.27.216.81-0184"
+    type: "ss"
+    server: "40.27.216.81"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.180-5128"
+    type: "ss"
+    server: "178.93.212.180"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.27-0178"
+    type: "ss"
+    server: "178.93.212.27"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%BA%F0%9F%87%A6UA-178.93.231.18-5138"
+    type: "ss"
+    server: "178.93.231.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%BA%F0%9F%87%B8US-40.27.216.27-0183"
+    type: "ss"
+    server: "40.27.216.27"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.135-5131"
+    type: "ss"
+    server: "178.93.212.135"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%BA%F0%9F%87%B8US-40.27.216.72-0180"
+    type: "ss"
+    server: "40.27.216.72"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.189-5123"
+    type: "ss"
+    server: "178.93.212.189"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.225-5146"
+    type: "ss"
+    server: "178.93.212.225"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%BA%F0%9F%87%B8US-185.116.173.18-0173"
+    type: "ss"
+    server: "185.116.173.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.18-0186"
+    type: "ss"
+    server: "178.93.212.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.45-5149"
+    type: "ss"
+    server: "178.93.212.45"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%BA%F0%9F%87%B8US-158.173.6.209-4953"
+    type: "ss"
+    server: "158.173.6.209"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.162-5144"
+    type: "ss"
+    server: "178.93.212.162"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.90-5143"
+    type: "ss"
+    server: "178.93.212.90"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%BA%F0%9F%87%B8US-76.9.109.54-0166"
+    type: "ss"
+    server: "76.9.109.54"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%BA%F0%9F%87%B8US-158.173.4.9-0160"
     type: "ss"
     server: "158.173.4.9"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
 
-  - name: "%F0%9F%87%AE%F0%9F%87%B9IT-202.50.253.135-3232"
+  - name: "%F0%9F%87%BA%F0%9F%87%B8US-158.173.4.209-4952"
     type: "ss"
-    server: "202.50.253.135"
-    port: 2999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%A6%F0%9F%87%AAAE-151.247.88.63-0986"
-    type: "ss"
-    server: "151.247.88.63"
+    server: "158.173.4.209"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
 
-  - name: "%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.81-3245"
+  - name: "%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.81-5122"
     type: "ss"
     server: "178.93.212.81"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
 
-  - name: "%F0%9F%87%A9%F0%9F%87%AADE-152.233.20.235-0904"
+  - name: "%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.99-5140"
+    type: "ss"
+    server: "178.93.212.99"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%BA%F0%9F%87%B8US-158.173.6.9-4960"
+    type: "ss"
+    server: "158.173.6.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.126-5137"
+    type: "ss"
+    server: "178.93.212.126"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%BA%F0%9F%87%B8US-40.27.216.45-0181"
+    type: "ss"
+    server: "40.27.216.45"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%A8%F0%9F%87%A6CA-158.173.16.9-4954"
+    type: "ss"
+    server: "158.173.16.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.216-5136"
+    type: "ss"
+    server: "178.93.212.216"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.207-5142"
+    type: "ss"
+    server: "178.93.212.207"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.171-5135"
+    type: "ss"
+    server: "178.93.212.171"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.108-5133"
+    type: "ss"
+    server: "178.93.212.108"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%BA%F0%9F%87%B8US-185.155.103.209-5051"
+    type: "ss"
+    server: "185.155.103.209"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%BA%F0%9F%87%B8US-23.108.41.72-0174"
+    type: "ss"
+    server: "23.108.41.72"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%BA%F0%9F%87%B8US-69.10.173.62-0191"
+    type: "ss"
+    server: "69.10.173.62"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%BA%F0%9F%87%B8US-66.163.114.246-0193"
+    type: "ss"
+    server: "66.163.114.246"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%BA%F0%9F%87%B8US-173.244.56.9-0162"
+    type: "ss"
+    server: "173.244.56.9"
+    port: 443
+    cipher: "aes-128-gcm"
+    password: "shadowsocks"
+
+  - name: "%F0%9F%87%BA%F0%9F%87%B8US-185.116.173.9-0163"
+    type: "ss"
+    server: "185.116.173.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%BA%F0%9F%87%B8US-167.88.63.29-0194"
+    type: "ss"
+    server: "167.88.63.29"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%BA%F0%9F%87%B8US-173.244.56.6-0169"
+    type: "ss"
+    server: "173.244.56.6"
+    port: 443
+    cipher: "aes-128-gcm"
+    password: "shadowsocks"
+
+  - name: "%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.198-0195"
+    type: "ss"
+    server: "178.93.212.198"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-158.173.134.9-0269"
+    type: "ss"
+    server: "158.173.134.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%BA%F0%9F%87%B8US-185.155.103.9-5050"
+    type: "ss"
+    server: "185.155.103.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-198.244.201.129-0209"
+    type: "ss"
+    server: "198.244.201.129"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-146.70.61.37-5212"
+    type: "ss"
+    server: "146.70.61.37"
+    port: 8080
+    cipher: "rc4-md5"
+    password: "14fFPrbezE3HDZzsMOr6"
+
+  - name: "%F0%9F%87%BA%F0%9F%87%A6UA-188.191.111.9-5132"
+    type: "ss"
+    server: "188.191.111.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.72-0198"
+    type: "ss"
+    server: "178.93.212.72"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%BA%F0%9F%87%A6UA-188.191.111.59-5126"
+    type: "ss"
+    server: "188.191.111.59"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%A9%F0%9F%87%AADE-64.204.147.243-0228"
+    type: "ss"
+    server: "64.204.147.243"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-82.153.62.145-0237"
+    type: "ss"
+    server: "82.153.62.145"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-185.176.206.9-0273"
+    type: "ss"
+    server: "185.176.206.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%B3%F0%9F%87%B1NL-108.181.124.226-4950"
+    type: "ss"
+    server: "108.181.124.226"
+    port: 443
+    cipher: "chacha20-ietf-poly1305"
+    password: "6daLqV3AjUb3"
+
+  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-82.38.31.179-4999"
+    type: "ss"
+    server: "82.38.31.179"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+
+  - name: "%F0%9F%87%AB%F0%9F%87%B7FR-178.92.58.36-0216"
+    type: "ss"
+    server: "178.92.58.36"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%A9%F0%9F%87%AADE-152.233.20.235-0220"
     type: "ss"
     server: "152.233.20.235"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
 
-  - name: "%F0%9F%87%AE%F0%9F%87%B9IT-202.50.253.45-3227"
+  - name: "%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.63-0192"
     type: "ss"
-    server: "202.50.253.45"
-    port: 2999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%AE%F0%9F%87%B9IT-202.50.253.128-3223"
-    type: "ss"
-    server: "202.50.253.128"
+    server: "178.93.212.63"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
 
-  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-82.38.31.194-3120"
+  - name: "%F0%9F%87%BA%F0%9F%87%A6UA-188.191.111.19-5147"
     type: "ss"
-    server: "82.38.31.194"
+    server: "188.191.111.19"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-82.153.62.108-5018"
+    type: "ss"
+    server: "82.153.62.108"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-82.38.31.190-4994"
+    type: "ss"
+    server: "82.38.31.190"
     port: 8080
     cipher: "chacha20-ietf-poly1305"
     password: "k1dBOmOB4oqi7Ump37a1bQ"
 
-  - name: "%F0%9F%87%AE%F0%9F%87%B9IT-202.50.253.144-3211"
+  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-198.244.202.215-0210"
     type: "ss"
-    server: "202.50.253.144"
-    port: 2999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%A6%F0%9F%87%AAAE-151.247.88.81-3189"
-    type: "ss"
-    server: "151.247.88.81"
+    server: "198.244.202.215"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
 
-  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-82.38.31.186-3116"
+  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-82.38.31.207-0223"
     type: "ss"
-    server: "82.38.31.186"
+    server: "82.38.31.207"
     port: 8080
     cipher: "chacha20-ietf-poly1305"
     password: "k1dBOmOB4oqi7Ump37a1bQ"
 
-  - name: "%F0%9F%87%A9%F0%9F%87%AADE-64.204.147.9-3294"
+  - name: "%F0%9F%87%B3%F0%9F%87%B1NL-217.217.212.54-0203"
     type: "ss"
-    server: "64.204.147.9"
+    server: "217.217.212.54"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
 
-  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-82.38.31.208-3127"
+  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-82.38.31.181-0240"
+    type: "ss"
+    server: "82.38.31.181"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+
+  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-82.38.31.208-5019"
     type: "ss"
     server: "82.38.31.208"
     port: 8080
     cipher: "chacha20-ietf-poly1305"
     password: "k1dBOmOB4oqi7Ump37a1bQ"
 
-  - name: "%F0%9F%87%AE%F0%9F%87%B9IT-202.50.253.108-3226"
+  - name: "%F0%9F%87%A9%F0%9F%87%AADE-151.242.31.90-5088"
     type: "ss"
-    server: "202.50.253.108"
-    port: 2999
+    server: "151.242.31.90"
+    port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
 
-  - name: "%F0%9F%87%AE%F0%9F%87%B9IT-202.50.253.36-3221"
+  - name: "%F0%9F%87%B3%F0%9F%87%B1NL-193.29.139.223-5247"
     type: "ss"
-    server: "202.50.253.36"
+    server: "193.29.139.223"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+
+  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-82.153.62.36-5006"
+    type: "ss"
+    server: "82.153.62.36"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%AA%F0%9F%87%B8ES-93.177.115.36-4966"
+    type: "ss"
+    server: "93.177.115.36"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%A9%F0%9F%87%AADE-158.173.140.9-4959"
+    type: "ss"
+    server: "158.173.140.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-82.38.31.203-0225"
+    type: "ss"
+    server: "82.38.31.203"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+
+  - name: "%F0%9F%87%A9%F0%9F%87%AADE-64.204.147.216-0522"
+    type: "ss"
+    server: "64.204.147.216"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-82.38.31.187-5041"
+    type: "ss"
+    server: "82.38.31.187"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+
+  - name: "%F0%9F%87%BA%F0%9F%87%A6UA-188.191.111.39-5130"
+    type: "ss"
+    server: "188.191.111.39"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-82.38.31.214-4988"
+    type: "ss"
+    server: "82.38.31.214"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+
+  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-82.38.31.206-5001"
+    type: "ss"
+    server: "82.38.31.206"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+
+  - name: "%F0%9F%87%BA%F0%9F%87%A6UA-188.191.111.49-5134"
+    type: "ss"
+    server: "188.191.111.49"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-82.153.62.9-5004"
+    type: "ss"
+    server: "82.153.62.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%B2%F0%9F%87%A9MD-158.173.196.82-0272"
+    type: "ss"
+    server: "158.173.196.82"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%A9%F0%9F%87%AADE-64.204.147.162-0205"
+    type: "ss"
+    server: "64.204.147.162"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-82.38.31.191-5042"
+    type: "ss"
+    server: "82.38.31.191"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+
+  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-82.153.62.117-5030"
+    type: "ss"
+    server: "82.153.62.117"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-82.38.31.189-5211"
+    type: "ss"
+    server: "82.38.31.189"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+
+  - name: "%F0%9F%87%BA%F0%9F%87%A6UA-188.191.111.29-0212"
+    type: "ss"
+    server: "188.191.111.29"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%AA%F0%9F%87%AAEE-158.173.197.18-0274"
+    type: "ss"
+    server: "158.173.197.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-82.153.62.18-0254"
+    type: "ss"
+    server: "82.153.62.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-82.153.62.136-5035"
+    type: "ss"
+    server: "82.153.62.136"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%A9%F0%9F%87%AADE-151.242.31.36-5057"
+    type: "ss"
+    server: "151.242.31.36"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-82.38.31.216-0229"
+    type: "ss"
+    server: "82.38.31.216"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+
+  - name: "%F0%9F%87%B3%F0%9F%87%B1NL-217.217.212.36-0201"
+    type: "ss"
+    server: "217.217.212.36"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%A9%F0%9F%87%AADE-151.242.31.18-5085"
+    type: "ss"
+    server: "151.242.31.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-82.153.233.27-5025"
+    type: "ss"
+    server: "82.153.233.27"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-82.38.31.212-4995"
+    type: "ss"
+    server: "82.38.31.212"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+
+  - name: "%F0%9F%87%B3%F0%9F%87%B1NL-109.201.152.181-8012"
+    type: "ss"
+    server: "109.201.152.181"
+    port: 443
+    cipher: "aes-128-cfb"
+    password: "shadowsocks"
+
+  - name: "%F0%9F%87%AA%F0%9F%87%B8ES-93.177.115.27-4967"
+    type: "ss"
+    server: "93.177.115.27"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-82.38.31.202-5048"
+    type: "ss"
+    server: "82.38.31.202"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+
+  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-82.153.62.99-0234"
+    type: "ss"
+    server: "82.153.62.99"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%A9%F0%9F%87%AADE-151.242.31.108-5084"
+    type: "ss"
+    server: "151.242.31.108"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-82.153.62.190-4986"
+    type: "ss"
+    server: "82.153.62.190"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-82.38.31.180-4997"
+    type: "ss"
+    server: "82.38.31.180"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+
+  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-82.38.31.184-5213"
+    type: "ss"
+    server: "82.38.31.184"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+
+  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-82.38.31.217-5031"
+    type: "ss"
+    server: "82.38.31.217"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+
+  - name: "%F0%9F%87%B3%F0%9F%87%B1NL-193.29.139.168-5101"
+    type: "ss"
+    server: "193.29.139.168"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "QCXDxuDlTTMD7jtgHUjIoj"
+
+  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-82.153.62.27-5007"
+    type: "ss"
+    server: "82.153.62.27"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%AA%F0%9F%87%B8ES-93.177.115.54-4969"
+    type: "ss"
+    server: "93.177.115.54"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%AE%F0%9F%87%B9IT-202.50.253.20-5117"
+    type: "ss"
+    server: "202.50.253.20"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -1105,21 +1113,21 @@ proxy-groups:
       - "github.com/freefq%20-%20%E5%B9%BF%E4%B8%9C%E7%9C%81%E6%B1%9F%E9%97%A8%E5%B8%82%E7%A7%BB%E5%8A%A8%2012"
       - "github.com/freefq - 美国Fastly全球Anycast节点 13"
       - "github.com/freefq - 美国CloudFlare节点 14"
-      - "%E7%BE%8E%E5%9B%BD+V2CROSS.COM"
-      - "美国 加州"
+      - "%E4%BC%8A%E6%9C%97+V2CROSS.COM"
       - "%E5%8D%97%E9%9D%9E+V2CROSS.COM"
-      - "%E4%BF%84%E7%BD%97%E6%96%AF+V2CROSS.COM"
-      - "%E7%88%B1%E6%B2%99%E5%B0%BC%E4%BA%9A+V2CROSS.COM"
-      - "%F0%9F%87%BA%F0%9F%87%B8US-62.169.132.9-3154"
-      - "%F0%9F%87%BA%F0%9F%87%B8US-40.27.216.18-3275"
-      - "%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.117-0887"
-      - "%F0%9F%87%BA%F0%9F%87%B8US-23.108.41.72-0995"
-      - "%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.108-3252"
-      - "%F0%9F%87%BA%F0%9F%87%B8US-152.233.5.163-1021"
-      - "%F0%9F%87%BA%F0%9F%87%B8US-176.116.32.9-0998"
-      - "%F0%9F%87%BA%F0%9F%87%B8US-40.27.216.54-3280"
-      - "%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.135-3253"
-      - "%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.189-3248"
+      - "%E7%BE%8E%E5%9B%BD+CloudFlare%E8%8A%82%E7%82%B9"
+      - "%E7%91%9E%E5%85%B8+V2CROSS.COM"
+      - "美国 加州"
+      - "%E7%BE%8E%E5%9B%BD+%E5%8D%8E%E7%9B%9B%E9%A1%BFCogent%E9%80%9A%E4%BF%A1%E5%85%AC%E5%8F%B8"
+      - "美国 加州"
+      - "伊朗 V2CROSS.COM"
+      - "%E7%91%9E%E5%85%B8+V2CROSS.COM"
+      - "%E7%91%9E%E5%85%B8+V2CROSS.COM"
+      - "%F0%9F%87%BA%F0%9F%87%B8US-76.9.109.81-0167"
+      - "%F0%9F%87%BA%F0%9F%87%B8US-76.9.109.72-0170"
+      - "%F0%9F%87%BA%F0%9F%87%B8US-76.9.109.9-0171"
+      - "%F0%9F%87%BA%F0%9F%87%B8US-76.9.109.18-0164"
+      - "%F0%9F%87%BA%F0%9F%87%B8US-76.9.109.63-0168"
   - name: Auto
     type: url-test
     proxies:
@@ -1138,21 +1146,21 @@ proxy-groups:
       - "github.com/freefq%20-%20%E5%B9%BF%E4%B8%9C%E7%9C%81%E6%B1%9F%E9%97%A8%E5%B8%82%E7%A7%BB%E5%8A%A8%2012"
       - "github.com/freefq - 美国Fastly全球Anycast节点 13"
       - "github.com/freefq - 美国CloudFlare节点 14"
-      - "%E7%BE%8E%E5%9B%BD+V2CROSS.COM"
-      - "美国 加州"
+      - "%E4%BC%8A%E6%9C%97+V2CROSS.COM"
       - "%E5%8D%97%E9%9D%9E+V2CROSS.COM"
-      - "%E4%BF%84%E7%BD%97%E6%96%AF+V2CROSS.COM"
-      - "%E7%88%B1%E6%B2%99%E5%B0%BC%E4%BA%9A+V2CROSS.COM"
-      - "%F0%9F%87%BA%F0%9F%87%B8US-62.169.132.9-3154"
-      - "%F0%9F%87%BA%F0%9F%87%B8US-40.27.216.18-3275"
-      - "%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.117-0887"
-      - "%F0%9F%87%BA%F0%9F%87%B8US-23.108.41.72-0995"
-      - "%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.108-3252"
-      - "%F0%9F%87%BA%F0%9F%87%B8US-152.233.5.163-1021"
-      - "%F0%9F%87%BA%F0%9F%87%B8US-176.116.32.9-0998"
-      - "%F0%9F%87%BA%F0%9F%87%B8US-40.27.216.54-3280"
-      - "%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.135-3253"
-      - "%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.189-3248"
+      - "%E7%BE%8E%E5%9B%BD+CloudFlare%E8%8A%82%E7%82%B9"
+      - "%E7%91%9E%E5%85%B8+V2CROSS.COM"
+      - "美国 加州"
+      - "%E7%BE%8E%E5%9B%BD+%E5%8D%8E%E7%9B%9B%E9%A1%BFCogent%E9%80%9A%E4%BF%A1%E5%85%AC%E5%8F%B8"
+      - "美国 加州"
+      - "伊朗 V2CROSS.COM"
+      - "%E7%91%9E%E5%85%B8+V2CROSS.COM"
+      - "%E7%91%9E%E5%85%B8+V2CROSS.COM"
+      - "%F0%9F%87%BA%F0%9F%87%B8US-76.9.109.81-0167"
+      - "%F0%9F%87%BA%F0%9F%87%B8US-76.9.109.72-0170"
+      - "%F0%9F%87%BA%F0%9F%87%B8US-76.9.109.9-0171"
+      - "%F0%9F%87%BA%F0%9F%87%B8US-76.9.109.18-0164"
+      - "%F0%9F%87%BA%F0%9F%87%B8US-76.9.109.63-0168"
     url: http://www.gstatic.com/generate_204
     interval: 300
 
